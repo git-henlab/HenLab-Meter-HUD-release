@@ -2,9 +2,9 @@
 
 Codex, Claude Code, Google Antigravity를 **얼마나 썼고 한도가 얼마나 남았는지** 보여 주는 Windows용 작은 창입니다. 다른 창 위에 항상 떠 있습니다.
 
-> 시험 버전입니다. 저작권은 HenLab에 있으며, 사용 조건은 아직 정해지지 않았습니다.
+> 시험 버전입니다. 무료로 쓸 수 있지만 재배포와 수정은 할 수 없습니다. [사용 조건](LICENSE.txt)을 확인하세요.
 >
-> Codex, Claude Code, Antigravity를 만든 회사와 관계없는 비공식 프로그램입니다.
+> OpenAI, Anthropic, Google과 관계없는 비공식 프로그램입니다.
 
 ## 필요한 것
 
@@ -89,3 +89,10 @@ HUD가 인터넷으로 보내는 것
 ## 삭제
 
 Windows **설정 → 앱 → 설치된 앱**에서 HenLab Meter HUD를 제거합니다. 저장된 정보까지 지우려면 `%APPDATA%\HenLab Meter HUD` 폴더도 삭제하세요.
+
+## 사용 조건과 저작권
+
+- [사용 조건](LICENSE.txt)
+- [외부 소프트웨어 저작권 안내](THIRD-PARTY-NOTICES.txt)
+
+두 파일은 프로그램 설치 폴더에도 들어 있습니다.
